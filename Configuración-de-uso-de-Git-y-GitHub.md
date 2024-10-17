@@ -14,6 +14,8 @@ Dentro de la carpeta damos click derecho, mas opciones y damos click en Git bash
 
 ## 3. TRES:
 
+Copiar la llave de clonacion del GitHub y clonarla en la carpeta usando el codigo `git clone <link de clonacion>`
+
 
 ## 4. CUATRO:
 
