@@ -29,7 +29,7 @@ Nos ubicamos en la carpeta usando el codigo cd "taller02-BvDiaz"
 
 Nos dirigimos a NETBEANS y creamos un nuevo proyecto y en la linea 17 ubicamos el siguiente codigo y le damos a run.
 
-System.out.println("Ejemplo básico de Java Versionado a través de Git Manejado desde GitHub");
+`System.out.println("Ejemplo básico de Java Versionado a través de Git Manejado desde GitHub");`
 
 ![image](https://github.com/user-attachments/assets/df5e5dfe-578b-4a53-964e-af31a174876e)
 
@@ -63,7 +63,7 @@ Actualizamos GitHub y deberia salirnos el proyecto en el repositorio asignado.
 
 Regresamos a NETBEANS y modificamos la linea 17 con el siguiente codigo Y le damos a run.
 
-System.out.println("Ejemplo de Java Manejado desde GitHub Versionado a través de Git Creado por <ubicar su usuario de github>");
+`System.out.println("Ejemplo de Java Manejado desde GitHub Versionado a través de Git Creado por <ubicar su usuario de github>");`
 
 ## 9. NUEVE:
 
@@ -86,7 +86,7 @@ d.
 
 Creamos otro proyecto en NETBEANS y en la linea 17 ubicamos.
 
-System.out.println("Ejemplo dos básico de Java Versionado a través de Git Manejado desde GitHub Además se usar GitHubClassroom");
+`System.out.println("Ejemplo dos básico de Java Versionado a través de Git Manejado desde GitHub Además se usar GitHubClassroom");`
 
 ## 11. ONCE:
 
